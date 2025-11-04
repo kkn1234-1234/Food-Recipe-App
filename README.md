@@ -65,11 +65,18 @@ Add screenshots here showing main features and UI:
 <img width="267" height="715" alt="Screenshot 2025-11-04 080843" src="https://github.com/user-attachments/assets/b272b64d-a3aa-4d46-bb08-034a0e066bde" />
 <img width="1919" height="1005" alt="Screenshot 2025-11-04 081210" src="https://github.com/user-attachments/assets/2ac80e68-0669-41f9-aef4-8d10c483b38b" />
 
-## License
+## ✍️ Author
+
+- MARLA KARTHIKEYAN
+
+---
+
+## 💼 License
 
 MIT
 
 ---
+
 
 
 
