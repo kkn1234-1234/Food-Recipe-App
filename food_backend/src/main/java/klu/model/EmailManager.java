@@ -1,6 +1,7 @@
 package klu.model;
 
 import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.beans.factory.annotation.Value;
 import org.springframework.mail.SimpleMailMessage;
 import org.springframework.mail.javamail.JavaMailSender;
 import org.springframework.stereotype.Service;
@@ -11,12 +12,15 @@ public class EmailManager {
 	@Autowired
     JavaMailSender JMS;
 	
+	@Value("${spring.mail.username}")
+	String fromAddress;
+	
 	public String sendEmail(String toEmail, String subject, String message) 
 	{
 		try 
 		{
 			SimpleMailMessage mailMessage = new SimpleMailMessage();
-			mailMessage.setFrom("foodattackers@gmail.com");
+			mailMessage.setFrom(fromAddress);
 			mailMessage.setTo(toEmail);
 			mailMessage.setSubject(subject);
 			mailMessage.setText(message);

@@ -7,6 +7,7 @@ import java.util.Map;
 
 import javax.crypto.SecretKey;
 
+import org.springframework.beans.factory.annotation.Value;
 import org.springframework.stereotype.Service;
 
 import io.jsonwebtoken.Claims;
@@ -16,8 +17,12 @@ import io.jsonwebtoken.security.Keys;
 @Service
 public class JWTManager {
 
-	public final String SEC_KEY = "REMOVED";
-	public final SecretKey KEY = Keys.hmacShaKeyFor(SEC_KEY.getBytes());
+	private final SecretKey KEY;
+	
+	public JWTManager(@Value("${jwt.secret}") String secret)
+	{
+		KEY = Keys.hmacShaKeyFor(secret.getBytes());
+	}
 	
 	//Generate JWT 
 	public String generateToken(String email)
