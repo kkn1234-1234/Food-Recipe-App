@@ -37,7 +37,7 @@ User details such as email, fullname, and password are stored securely. Example 
 - Clone the repository:  
   `git clone https://github.com/kkn1234-1234/Food-Recipe-App.git`
 - Follow instructions in `/client` and `/server` directories for frontend and backend setup.
-- Configure database credentials in the backend as needed.
+- In `food_backend`, copy `.env.example` to `.env` and fill in your database and mail settings. Git ignores `.env`.
 
 ## Screenshots
 
